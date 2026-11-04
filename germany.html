@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Germany Wines — Ahh Bee's Wines</title>
-  <meta name="description" content="Discover the best wines from Germany — Riesling country from Mosel to Rheingau. On-base and off-base picks by Abby deVarennes.">
+  <meta name="description" content="Discover the best wines from Germany — Riesling from dry to sweet, how to read a German wine label, Spätburgunder, and the major regions from Mosel to Baden. On-base and off-base picks by Abby deVarennes.">
   <meta property="og:title" content="Germany Wines — Ahh Bee's Wines">
   <meta property="og:description" content="Discover the best wines from Germany — Riesling country from Mosel to Rheingau. On-base and off-base picks for TACC travelers.">
   <meta property="og:image" content="https://ahhbeeswines.com/images/germany-mosel-vineyard-banner.jpg">
@@ -55,6 +55,20 @@
   <div class="container region-nav">
     <a href="index.html">← Back to All Regions</a>
   </div>
+
+  <nav class="container" aria-label="On this page">
+    <ul class="page-jump">
+      <li><a href="#quick-picks">Class 6 Picks</a></li>
+      <li><a href="#off-base">Off-Base Picks</a></li>
+      <li><a href="#overview">Overview</a></li>
+      <li><a href="#sweetness">Dry to Sweet</a></li>
+      <li><a href="#grape-names">Grape Names</a></li>
+      <li><a href="#aging">Aging Riesling</a></li>
+      <li><a href="#labels">Reading Labels</a></li>
+      <li><a href="#wine-regions">Wine Regions</a></li>
+      <li><a href="#spatburgunder">Spätburgunder</a></li>
+    </ul>
+  </nav>
 
   <!-- Class 6 BX -->
   <section id="quick-picks" class="section">
@@ -207,34 +221,35 @@
     </div>
   </section>
 
-  <!-- Educational Content -->
-  <section id="education" class="section">
+  <!-- Overview -->
+  <section id="overview" class="section">
     <div class="container">
+      <h2>Germany: More Than Just Sweet Riesling</h2>
+      <p class="section-intro">Germany is one of the world's great <strong>cool-climate</strong> wine countries. It's most famous for Riesling, but it also makes excellent Pinot Noir (called Spätburgunder here), Silvaner, and plenty of other grapes.</p>
+
+      <div class="edu-block">
+        <h3>Five Things to Know</h3>
+        <ul class="edu-list">
+          <li><strong>It's mostly white wine.</strong> Roughly two-thirds of Germany's vineyard area is planted with white grape varieties.</li>
+          <li><strong>Riesling is the star.</strong> Germany's signature grape is known for intense aromas, bright acidity, and an exceptional ability to age.</li>
+          <li><strong>German wine isn't automatically sweet!</strong> Germany makes everything from bone-dry Riesling to intensely sweet dessert wines. Many of the country's best wines today are dry.</li>
+          <li><strong>Cool climate, rivers, and time.</strong> A relatively cool climate and a long growing season let grapes ripen slowly while holding on to their acidity. Many top vineyards sit on slopes along rivers like the Mosel and the Rhine, where the water and the angle of the hillside help catch warmth and sunlight.</li>
+          <li><strong>Climate change is reshaping things.</strong> Warmer growing seasons are creating new opportunities for red grapes, especially Spätburgunder. But more heat, drought, and extreme weather also bring real challenges.</li>
+        </ul>
+      </div>
+
       <div class="edu-block">
         <h3>Riesling</h3>
         <p>German wines are mostly white — about two-thirds of all wine produced in Germany comes from white grapes. The most famous is <strong>Riesling</strong>, which is super versatile and can be dry (trocken), off-dry (halbtrocken), or sweet (spätlese, auslese). It often tastes like green apple, peach, or lemon with a crisp, refreshing finish.</p>
       </div>
 
-      <!-- German Sweetness Scale -->
-      <h3 style="margin-top: 2rem; text-align: center;">German Wine Sweetness Scale</h3>
-      <div class="sweetness-scale">
-        <div class="sweetness-scale__item">
-          <img src="images/german-sweetness-scale-dry.png" alt="Trocken means Dry" class="content-image">
+      <h3 style="margin-top: 2rem;">White vs. Red in German Vineyards</h3>
+      <div class="split-bar" role="img" aria-label="About two-thirds of German vineyard area is white grapes and about one-third is red grapes">
+        <div class="split-bar__track">
+          <span class="split-bar__white" style="width: 67%;">White ~⅔</span>
+          <span class="split-bar__red" style="width: 33%;">Red ~⅓</span>
         </div>
-        <div class="sweetness-scale__item">
-          <img src="images/german-sweetness-scale-semi-sweet.png" alt="Halbtrocken means Semi-Sweet" class="content-image">
-        </div>
-        <div class="sweetness-scale__item">
-          <img src="images/german-sweetness-scale-sweet.png" alt="Spätlese and Auslese mean Sweet" class="content-image">
-        </div>
-      </div>
-
-      <h2 style="margin-top:3rem;">Region &amp; Grape Overview</h2>
-
-      <div class="map-section">
-        <div class="map-wrap">
-          <img src="images/germany-wine-regions-map.png" alt="Map of German wine regions" class="content-image">
-        </div>
+        <p class="split-bar__caption">Share of vineyard area, approximate</p>
       </div>
 
       <div class="pie-chart-section">
@@ -260,6 +275,411 @@
           </div>
         </div>
       </div>
+    </div>
+  </section>
+
+  <!-- Riesling Sweetness Spectrum -->
+  <section id="sweetness" class="section section--alt">
+    <div class="container">
+      <h2>The Riesling Sweetness Spectrum</h2>
+      <p class="section-intro">Riesling is one grape that can make wines anywhere from <strong>completely dry to intensely sweet</strong>. These label words tell you where a bottle sits on the scale.</p>
+
+      <div class="spectrum">
+        <div class="spectrum__bar" aria-hidden="true"></div>
+        <div class="spectrum__ends" aria-hidden="true"><span>Dry</span><span>Sweet</span></div>
+        <ol class="spectrum__steps">
+          <li class="spectrum__step">
+            <div class="spectrum__term">Trocken</div>
+            <div class="spectrum__meaning">Dry; little perceptible sweetness</div>
+            <div class="spectrum__taste">Lemon, green apple, mineral</div>
+          </li>
+          <li class="spectrum__step">
+            <div class="spectrum__term">Halbtrocken</div>
+            <div class="spectrum__meaning">Half-dry; mildly off-dry</div>
+            <div class="spectrum__taste">Peach, citrus, gentle sweetness</div>
+          </li>
+          <li class="spectrum__step">
+            <div class="spectrum__term">Feinherb</div>
+            <div class="spectrum__meaning">Commonly off-dry; not a legally defined category</div>
+            <div class="spectrum__taste">Apricot, apple, balanced sweetness</div>
+          </li>
+          <li class="spectrum__step">
+            <div class="spectrum__term">Lieblich</div>
+            <div class="spectrum__meaning">Noticeably sweet</div>
+            <div class="spectrum__taste">Ripe peach, honey, floral</div>
+          </li>
+          <li class="spectrum__step">
+            <div class="spectrum__term">Süß</div>
+            <div class="spectrum__meaning">Sweet</div>
+            <div class="spectrum__taste">Honey, ripe apricot, candied fruit</div>
+          </li>
+        </ol>
+      </div>
+
+      <details class="learn-more">
+        <summary>For the curious: the official sugar limits</summary>
+        <p>Trocken, halbtrocken, lieblich, and süß have legal definitions based on residual sugar (the grape sugar left after fermentation), measured in grams per liter:</p>
+        <ul>
+          <li><strong>Trocken:</strong> up to 4 g/L, or up to 9 g/L if the acidity is high enough to balance it</li>
+          <li><strong>Halbtrocken:</strong> up to 12 g/L, or up to 18 g/L with enough balancing acidity</li>
+          <li><strong>Lieblich:</strong> up to 45 g/L</li>
+          <li><strong>Süß:</strong> 45 g/L or more</li>
+        </ul>
+        <p>Feinherb has no legal limit. Producers use it for wines that taste off-dry, which is why two "feinherb" bottles can taste quite different. Riesling's high acidity also means a wine with a little sugar can still taste surprisingly dry.</p>
+      </details>
+
+      <div class="edu-block" style="margin-top: 2rem;">
+        <h3>Ripeness Is Not the Same as Sweetness</h3>
+        <p>This is the part that trips up almost everyone. Words like <strong>Kabinett, Spätlese, Auslese, Beerenauslese, Trockenbeerenauslese,</strong> and <strong>Eiswein</strong> are <em>Prädikat</em> levels. They traditionally describe <strong>how ripe the grapes were at harvest</strong> (or special harvest conditions), not how sweet the finished wine tastes.</p>
+        <p>Riper grapes have more sugar, so a winemaker can choose to leave some of it in the wine (sweeter) or ferment it all into alcohol (drier). That's why you can find a <strong>Spätlese trocken</strong>: a late-harvest wine that's dry. The higher levels (Beerenauslese and beyond) are almost always sweet.</p>
+        <p><strong>Shopping tip:</strong> Kabinett and Spätlese don't guarantee sweetness. Look for trocken or feinherb on the label, check the alcohol (lower alcohol, around 8–10%, usually means more sweetness left in the wine), or look up the wine's residual sugar when it's available.</p>
+      </div>
+
+      <details class="learn-more">
+        <summary>Open the Prädikat ripeness ladder</summary>
+        <dl>
+          <dt>Kabinett</dt>
+          <dd>Wines from grapes meeting the first Prädikat ripeness level. Often light and delicate, and can be dry or sweet.</dd>
+          <dt>Spätlese</dt>
+          <dd>Literally "late harvest," made from riper grapes. Can be dry or sweet.</dd>
+          <dt>Auslese</dt>
+          <dd>Made from selected, very ripe bunches. Often richer, with both dry and sweet versions possible.</dd>
+          <dt>Beerenauslese (BA)</dt>
+          <dd>Individually selected, very ripe berries, generally producing intensely sweet wines.</dd>
+          <dt>Trockenbeerenauslese (TBA)</dt>
+          <dd>Highly concentrated, shriveled berries affected by botrytis ("noble rot"), producing exceptionally sweet wines. Despite the "trocken" in the name, it refers to the dried-up berries, not a dry wine!</dd>
+          <dt>Eiswein</dt>
+          <dd>Made from grapes naturally frozen on the vine and pressed while still frozen, giving concentrated sweetness and acidity. Warmer winters are making true Eiswein harvests increasingly rare.</dd>
+        </dl>
+      </details>
+
+      <h3 style="margin-top: 2.5rem;">Quick-Reference Sweetness Cards</h3>
+      <div class="sweetness-scale">
+        <div class="sweetness-scale__item">
+          <img src="images/german-sweetness-scale-dry.png" alt="Trocken means Dry" class="content-image">
+        </div>
+        <div class="sweetness-scale__item">
+          <img src="images/german-sweetness-scale-semi-sweet.png" alt="Halbtrocken means Semi-Sweet" class="content-image">
+        </div>
+        <div class="sweetness-scale__item">
+          <img src="images/german-sweetness-scale-sweet.png" alt="Spätlese and Auslese mean Sweet" class="content-image">
+        </div>
+      </div>
+      <p class="table-note text-center">Spätlese and Auslese wines are often sweet, but not always. If the label also says trocken, the wine is dry.</p>
+
+      <h3 style="margin-top: 2.5rem;">Try It: A Four-Glass Riesling Flight</h3>
+      <p class="section-intro">Line these up from dry to sweet and taste them in order. It's the fastest way to learn what the label words actually mean.</p>
+      <ol class="flight">
+        <li class="flight__glass"><strong>Riesling Trocken</strong>Dry. Your baseline: notice how the acidity makes your mouth water.</li>
+        <li class="flight__glass"><strong>Riesling Feinherb or Halbtrocken</strong>Off-dry. A touch of sweetness rounds out the edges.</li>
+        <li class="flight__glass"><strong>Riesling Kabinett</strong>Pick one with noticeable residual sugar for a light, medium-sweet impression.</li>
+        <li class="flight__glass"><strong>Riesling Spätlese</strong>Pick one with noticeable residual sugar for a sweeter, richer style.</li>
+      </ol>
+      <details class="learn-more">
+        <summary>Tasting prompts for your flight</summary>
+        <ul>
+          <li><strong>Acidity:</strong> Does each wine still feel fresh and zippy, even as it gets sweeter?</li>
+          <li><strong>Fruit:</strong> Do the flavors move from lemon and green apple toward peach, apricot, and honey?</li>
+          <li><strong>Sweetness:</strong> Which glass is the first one that tastes clearly sweet to you?</li>
+          <li><strong>Body:</strong> Does the wine feel heavier or silkier on your tongue as you go?</li>
+          <li><strong>Finish:</strong> How long do the flavors linger after you swallow?</li>
+        </ul>
+        <p>Remember: Kabinett and Spätlese don't guarantee sweetness, so check the label (or ask the shop) for a sweeter style when you're building this flight.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- Same Grape, Different Name -->
+  <section id="grape-names" class="section">
+    <div class="container">
+      <h2>Same Grape, Different Name: Understanding German Wine Labels</h2>
+      <p class="section-intro">German wines often offer familiar international grapes under unfamiliar names. <strong>"Burgunder"</strong> points to the Burgundy (Pinot) family of grapes, so Spätburgunder, Grauburgunder, and Weißburgunder are all Pinots. If you already like Pinot Noir or Pinot Grigio, this table helps you find its German cousin.</p>
+
+      <div class="wine-table-wrap" style="max-width: 760px; margin-left: auto; margin-right: auto;">
+        <table class="wine-table wine-table--compact">
+          <thead>
+            <tr class="wine-table__header-row table-header--germany">
+              <th>German Name</th>
+              <th>Other Name</th>
+              <th>What to Expect</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Spätburgunder</strong></td><td>Pinot Noir</td><td>Cherry, earthy, silky</td></tr>
+            <tr><td><strong>Grauburgunder</strong></td><td>Pinot Gris / Pinot Grigio</td><td>Pear, apple, rounded</td></tr>
+            <tr><td><strong>Weißburgunder</strong></td><td>Pinot Blanc</td><td>Crisp, delicate, floral</td></tr>
+            <tr><td><strong>Blauer Frühburgunder</strong></td><td>Pinot Noir Précoce</td><td>Red berries, delicate, aromatic</td></tr>
+            <tr><td><strong>Schwarzriesling</strong></td><td>Pinot Meunier</td><td>Red fruit, soft, fresh</td></tr>
+            <tr><td><strong>Lemberger</strong></td><td>Blaufränkisch</td><td>Blackberry, pepper, structured</td></tr>
+            <tr><td><strong>Ruländer</strong></td><td>Pinot Gris</td><td>Traditionally a richer style of Grauburgunder</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-note text-center"><strong>Watch out:</strong> Schwarzriesling is <strong>not actually Riesling</strong> despite its name; it's Pinot Meunier. And Ruländer and Grauburgunder are the <strong>same grape</strong>, but the names can hint at different traditions: Ruländer usually suggests a richer, sometimes sweeter style, while Grauburgunder usually means a drier, fresher one.</p>
+    </div>
+  </section>
+
+  <!-- Aging -->
+  <section id="aging" class="section section--alt">
+    <div class="container">
+      <h2>Why Can Riesling Age So Well?</h2>
+      <p class="section-intro">Most Riesling is delicious young, but the best German bottles can develop beautifully for decades. Four things make that possible.</p>
+
+      <div class="edu-block">
+        <p><strong>High acidity.</strong> Riesling holds on to lots of acidity in Germany's cool climate. That acidity gives the wine structure, freshness, and balance as it matures.</p>
+        <p><strong>Residual sugar.</strong> In sweeter styles, sugar balances the acidity and can help the wine last a remarkably long time. But dry Rieslings can age exceptionally well too.</p>
+        <p><strong>Concentration and balance.</strong> High-quality fruit, careful vineyard work, and concentrated flavors give the wine enough "stuffing" to keep evolving over time.</p>
+        <p><strong>Cool-climate growing conditions.</strong> Long ripening seasons let complex flavors develop while preserving the acidity that supports aging.</p>
+      </div>
+
+      <h3 style="margin-top: 2rem;">Young vs. Aged Riesling</h3>
+      <div class="wine-table-wrap" style="max-width: 640px; margin-left: auto; margin-right: auto;">
+        <table class="wine-table wine-table--compact">
+          <thead>
+            <tr class="wine-table__header-row table-header--germany">
+              <th>Young Riesling</th>
+              <th>Aged Riesling</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Green apple</td><td>Honey</td></tr>
+            <tr><td>Lemon and lime</td><td>Dried apricot</td></tr>
+            <tr><td>White peach</td><td>Toasted nuts</td></tr>
+            <tr><td>Floral aromas</td><td>Beeswax</td></tr>
+            <tr><td>Fresh mineral character</td><td>Petrol / kerosene-like "TDN" aroma</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <details class="learn-more">
+        <summary>Wait, my wine smells like petrol?</summary>
+        <p>Yes, and that can be a good thing! The distinctive petrol or kerosene note in some mature Rieslings comes from a natural aroma compound called <strong>TDN</strong>. It's a recognized characteristic of many aged Rieslings, <strong>not necessarily a wine fault</strong>. Some people love it, some don't, and it tends to be more noticeable in wines from sunnier sites and warmer vintages.</p>
+      </details>
+
+      <h3 style="margin-top: 2.5rem;">How Long Can It Age? (Approximate)</h3>
+      <ul class="aging-guide">
+        <li>
+          <div class="aging-guide__label">Everyday Riesling <span>often best within 1–5 years</span></div>
+          <div class="aging-guide__bar"><span style="width: 17%;"></span></div>
+        </li>
+        <li>
+          <div class="aging-guide__label">Quality dry Riesling <span>about 5–15 years, sometimes longer</span></div>
+          <div class="aging-guide__bar"><span style="width: 50%;"></span></div>
+        </li>
+        <li>
+          <div class="aging-guide__label">Premium Grosses Gewächs (GG) <span>often 10–20+ years</span></div>
+          <div class="aging-guide__bar"><span style="width: 70%;"></span></div>
+        </li>
+        <li>
+          <div class="aging-guide__label">High-quality sweet Riesling <span>potentially several decades</span></div>
+          <div class="aging-guide__bar"><span style="width: 100%;"></span></div>
+        </li>
+      </ul>
+      <p class="table-note text-center" style="margin-top: 0;">These are general guidelines, not guarantees. How a wine ages depends on the producer, vintage, the wine's structure, and how it's stored.</p>
+    </div>
+  </section>
+
+  <!-- Labels -->
+  <section id="labels" class="section">
+    <div class="container">
+      <h2>How to Read a German Wine Label</h2>
+      <p class="section-intro">German labels can look intimidating, but they're actually packed with useful information once you know where to look. Here's an example label (the estate and vineyard are made up for illustration; "Beispiel" means "example").</p>
+
+      <div class="label-demo">
+        <div class="label-demo__label" role="img" aria-label="Example German Riesling label with numbered parts">
+          <div class="label-demo__producer"><span class="label-demo__num">1</span>Weingut Beispiel</div>
+          <div class="label-demo__vintage"><span class="label-demo__num">2</span>2022</div>
+          <div class="label-demo__site"><span class="label-demo__num">3</span>Musterdorfer Sonnenhang</div>
+          <div class="label-demo__grape"><span class="label-demo__num">4</span>Riesling</div>
+          <div class="label-demo__pradikat"><span class="label-demo__num">5</span>Kabinett</div>
+          <div class="label-demo__dryness"><span class="label-demo__num">6</span>trocken</div>
+          <div class="label-demo__region"><span class="label-demo__num">7</span>Mosel · Prädikatswein</div>
+        </div>
+        <ol class="label-demo__key">
+          <li><strong>1. Producer:</strong> "Weingut" means wine estate or winery.</li>
+          <li><strong>2. Vintage:</strong> the year the grapes were harvested.</li>
+          <li><strong>3. Vineyard:</strong> often the village name plus "-er," then the vineyard. "Musterdorfer Sonnenhang" = the Sonnenhang vineyard in the village of Musterdorf.</li>
+          <li><strong>4. Grape:</strong> the variety in the bottle.</li>
+          <li><strong>5. Ripeness level:</strong> the Prädikat, describing grape ripeness at harvest, not sweetness.</li>
+          <li><strong>6. Dryness:</strong> this is the word that tells you how sweet it tastes. Here, a Kabinett that's dry.</li>
+          <li><strong>7. Region:</strong> one of Germany's 13 official wine regions, plus the quality category.</li>
+        </ol>
+      </div>
+
+      <h3 style="margin-top: 2rem;">Label Words Worth Knowing</h3>
+      <div class="wine-table-wrap" style="max-width: 760px; margin-left: auto; margin-right: auto;">
+        <table class="wine-table wine-table--compact">
+          <thead>
+            <tr class="wine-table__header-row table-header--germany">
+              <th>On the Label</th>
+              <th>What It Means</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Trocken</strong></td><td>Dry</td></tr>
+            <tr><td><strong>Halbtrocken</strong></td><td>Half-dry</td></tr>
+            <tr><td><strong>Feinherb</strong></td><td>Commonly off-dry (not legally defined)</td></tr>
+            <tr><td><strong>Kabinett</strong></td><td>Prädikat ripeness classification</td></tr>
+            <tr><td><strong>Spätlese</strong></td><td>Late-harvest ripeness classification</td></tr>
+            <tr><td><strong>Auslese</strong></td><td>Selected-harvest ripeness classification</td></tr>
+            <tr><td><strong>GG / Grosses Gewächs</strong></td><td>Designation for dry wines from top-classified VDP vineyard sites</td></tr>
+            <tr><td><strong>VDP</strong></td><td>An association of quality-focused German wine estates (look for the eagle on the bottle capsule)</td></tr>
+            <tr><td><strong>Sekt</strong></td><td>German sparkling wine</td></tr>
+            <tr><td><strong>Weingut</strong></td><td>Wine estate or winery</td></tr>
+            <tr><td><strong>Alte Reben</strong></td><td>Old vines</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <details class="learn-more">
+        <summary>Why don't some top dry wines say "Spätlese trocken"?</summary>
+        <p>Many VDP member estates keep the Prädikat words (Kabinett, Spätlese, Auslese) mostly for their wines with some sweetness. Their top dry wines from the best vineyards are labeled <strong>GG</strong> instead. So on a VDP bottle, "Spätlese" usually hints at a sweeter style, while "GG" means a dry wine from a top site.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- Wine Regions -->
+  <section id="wine-regions" class="section section--alt">
+    <div class="container">
+      <h2>Germany's Major Wine Regions</h2>
+      <p class="section-intro">Germany has 13 official wine regions, most of them clustered along rivers in the southwest of the country. Here are seven worth knowing.</p>
+
+      <figure class="content-figure">
+        <img src="images/germany-mosel-vineyard-banner.jpg" alt="Steep vineyards rising above the Mosel River" class="content-image">
+        <figcaption>The steep slate slopes of the Mosel, where vineyards can be so steep they're tended almost entirely by hand.</figcaption>
+      </figure>
+
+      <div class="region-profiles">
+        <article class="region-profile">
+          <h3>Mosel</h3>
+          <p class="region-profile__tagline">Steep slate, delicate Riesling</p>
+          <p>Vineyards cling to dramatically steep slate slopes along the winding Mosel River, some among the steepest in Europe. The river and the dark slate help the grapes ripen in a cool climate, producing light, delicate Rieslings with bright acidity, often with lower alcohol.</p>
+          <dl class="region-profile__facts">
+            <dt>Signature grapes</dt>
+            <dd>Riesling, plus Elbling and Müller-Thurgau</dd>
+            <dt>In three words</dt>
+            <dd>Delicate, zesty, mineral</dd>
+          </dl>
+        </article>
+
+        <article class="region-profile">
+          <h3>Rheingau</h3>
+          <p class="region-profile__tagline">Historic, structured, elegant</p>
+          <p>A short, south-facing stretch of the Rhine, and one of the most historically important Riesling regions in the world. The story goes that the term Spätlese was born here in 1775, when a delayed harvest at Schloss Johannisberg turned out unexpectedly great wine. Rheingau Rieslings tend to be a bit fuller and more structured than the Mosel's.</p>
+          <dl class="region-profile__facts">
+            <dt>Signature grapes</dt>
+            <dd>Riesling, Spätburgunder</dd>
+            <dt>In three words</dt>
+            <dd>Structured, elegant, classic</dd>
+          </dl>
+        </article>
+
+        <article class="region-profile">
+          <h3>Rheinhessen</h3>
+          <p class="region-profile__tagline">Big region, rising star</p>
+          <p>Germany's largest wine region, making a broad range of styles, from easy everyday wines to some of the country's most celebrated dry Rieslings. A new generation of winemakers has transformed its reputation over the past few decades.</p>
+          <dl class="region-profile__facts">
+            <dt>Signature grapes</dt>
+            <dd>Riesling, Müller-Thurgau, Silvaner, Dornfelder</dd>
+            <dt>In three words</dt>
+            <dd>Varied, bold, fresh</dd>
+          </dl>
+        </article>
+
+        <article class="region-profile">
+          <h3>Pfalz</h3>
+          <p class="region-profile__tagline">Sunny, generous, food-friendly</p>
+          <p>Sheltered by the Haardt Mountains, the Pfalz is relatively warm and sunny by German standards. That means fuller-bodied Rieslings, excellent Spätburgunder, and lots of good-value bottles.</p>
+          <dl class="region-profile__facts">
+            <dt>Signature grapes</dt>
+            <dd>Riesling, Spätburgunder, Grauburgunder, Weißburgunder</dd>
+            <dt>In three words</dt>
+            <dd>Ripe, full, juicy</dd>
+          </dl>
+        </article>
+
+        <article class="region-profile">
+          <h3>Nahe</h3>
+          <p class="region-profile__tagline">Small region, many soils</p>
+          <p>A small region along the Nahe River with a remarkable patchwork of soils, from volcanic rock to slate and sandstone. Its Rieslings are expressive and mineral-driven, often landing somewhere between the Mosel's delicacy and the Rheingau's structure.</p>
+          <dl class="region-profile__facts">
+            <dt>Signature grapes</dt>
+            <dd>Riesling, Müller-Thurgau, Grauburgunder</dd>
+            <dt>In three words</dt>
+            <dd>Expressive, mineral, precise</dd>
+          </dl>
+        </article>
+
+        <article class="region-profile">
+          <h3>Baden</h3>
+          <p class="region-profile__tagline">Germany's sunny south</p>
+          <p>Stretching along the Rhine across from Alsace, Baden is one of Germany's warmest wine regions. It's especially important for Spätburgunder, and also known for the Pinot family's white grapes.</p>
+          <dl class="region-profile__facts">
+            <dt>Signature grapes</dt>
+            <dd>Spätburgunder, Grauburgunder, Weißburgunder, Müller-Thurgau</dd>
+            <dt>In three words</dt>
+            <dd>Silky, ripe, elegant</dd>
+          </dl>
+        </article>
+
+        <article class="region-profile">
+          <h3>Franken</h3>
+          <p class="region-profile__tagline">Silvaner in a flat, round bottle</p>
+          <p>Franken (Franconia), in northern Bavaria, is especially associated with dry, earthy Silvaner. Look for the distinctive <strong>Bocksbeutel</strong>, a flattened, round-bellied bottle that's a symbol of the region.</p>
+          <dl class="region-profile__facts">
+            <dt>Signature grapes</dt>
+            <dd>Silvaner, Müller-Thurgau, Riesling</dd>
+            <dt>In three words</dt>
+            <dd>Dry, earthy, herbal</dd>
+          </dl>
+        </article>
+      </div>
+
+      <div class="map-section">
+        <div class="map-wrap">
+          <img src="images/germany-wine-regions-map.png" alt="Map of German wine regions" class="content-image">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Spätburgunder -->
+  <section id="spatburgunder" class="section">
+    <div class="container">
+      <h2>Germany's Rising Red Wine Star: Spätburgunder</h2>
+
+      <div class="edu-block">
+        <h3>Same Grape as Burgundy</h3>
+        <p><strong>Spätburgunder is the German name for Pinot Noir</strong>, the same grape that makes the famous red wines of Burgundy, France. Germany has one of the largest plantings of Pinot Noir in the world, though many people outside the country don't realize it.</p>
+        <p>Germany's historically cool climate favored white wines; red grapes often struggled to ripen fully. Warmer growing seasons have changed that in some regions, and today Germany makes <strong>ripe, high-quality Spätburgunder</strong> that can stand next to good red Burgundy.</p>
+        <p><strong>Where to look:</strong> <strong>Baden</strong> and the <strong>Pfalz</strong> in the warmer south, and the small, steep <strong>Ahr</strong> valley in the north, a region famous for its reds despite its northern location.</p>
+      </div>
+
+      <h3 style="margin-top: 2rem;">German Spätburgunder vs. Red Burgundy</h3>
+      <div class="wine-table-wrap" style="max-width: 760px; margin-left: auto; margin-right: auto;">
+        <table class="wine-table wine-table--compact">
+          <thead>
+            <tr class="wine-table__header-row table-header--germany">
+              <th>At a Glance</th>
+              <th>German Spätburgunder</th>
+              <th>Red Burgundy (France)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Grape</strong></td><td>Pinot Noir</td><td>Pinot Noir</td></tr>
+            <tr><td><strong>Label shows</strong></td><td>Usually the grape name (Spätburgunder)</td><td>Usually the place (village or vineyard), not the grape</td></tr>
+            <tr><td><strong>Often tastes like</strong></td><td>Red cherry, raspberry, earthy spice</td><td>Red cherry, forest floor, savory earth</td></tr>
+            <tr><td><strong>Body</strong></td><td>Light to medium</td><td>Light to medium</td></tr>
+            <tr><td><strong>Value</strong></td><td>Top bottles often cost less than Burgundy of similar quality</td><td>Top bottles can be very expensive</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-note text-center">Both can be elegant and complex. Within each, the style depends heavily on region, producer, vintage, and winemaking, so treat these as tendencies, not rules.</p>
+
+      <details class="learn-more">
+        <summary>Climate change: opportunity and risk</summary>
+        <p>Warmer seasons have helped German red wines ripen more reliably, but the picture isn't all positive. Growers are facing <strong>more heat stress, drought, hail, late frosts, and heavy rain</strong>. In July 2021, catastrophic flooding devastated the Ahr valley, destroying wineries and vineyards. Warmer winters are also making Eiswein harder to produce, and some growers worry about Riesling losing its signature freshness in hot years.</p>
+        <p>Winemakers are adapting by picking earlier, managing leaves to shade the grapes, planting at higher or cooler sites, and experimenting with new grape varieties.</p>
+      </details>
     </div>
   </section>
 
