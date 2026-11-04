@@ -59,47 +59,100 @@
     <a href="index.html">&larr; Back to All Regions</a>
   </div>
 
-  <!-- Top Picks -->
-  <section id="quick-picks" class="section">
-    <div class="container">
-      <h2>Top Picks</h2>
-      <p>Australia's three categories to seek out wherever you find them. These grapes and regions define what Australian wine does best.</p>
+  <nav class="container" aria-label="On this page">
+    <ul class="page-jump">
+      <li><a href="#top-wines">Top Wines</a></li>
+      <li><a href="#general-info">General Info</a></li>
+      <li><a href="#wines-to-buy">Wines to Buy</a></li>
+      <li><a href="#map">Map</a></li>
+      <li><a href="#grapes">Grapes</a></li>
+      <li><a href="#learn">Learn</a></li>
+    </ul>
+  </nav>
 
-      <div class="wine-table-wrap">
-        <table class="wine-table">
-          <thead>
-            <tr class="wine-table__header-row table-header--australia">
-              <th>Category</th>
-              <th>What to Look For</th>
-              <th>Why</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><strong>Red Wine</strong></td>
-              <td class="varietal--red">Shiraz from Barossa Valley</td>
-              <td>Australia's signature grape &mdash; bold, plummy, smooth with a hint of pepper spice. Hard to go wrong.</td>
-            </tr>
-            <tr>
-              <td><strong>White Wine</strong></td>
-              <td class="varietal--yellow">Chardonnay from Margaret River or Semillon from Hunter Valley</td>
-              <td>Margaret River Chardonnay is refined and mineral; Hunter Valley Semillon is unique &mdash; lean when young, honeyed and complex with age.</td>
-            </tr>
-            <tr>
-              <td><strong>Sparkling Wine</strong></td>
-              <td class="varietal--blue">Sparkling from Tasmania</td>
-              <td>Tasmania's cool climate produces some of the Southern Hemisphere's finest traditional-method bubbles, often compared to Champagne.</td>
-            </tr>
-          </tbody>
-        </table>
+  <!-- 1. Top Wines to Look For -->
+  <section id="top-wines" class="section">
+    <div class="container">
+      <h2>What to Buy in Australia</h2>
+      <p class="section-intro">The styles to seek out wherever you find them. These grapes and regions define what Australian wine does best.</p>
+      <div id="quick-picks">
+        <ol class="top-wines">
+          <li class="top-wine">
+            <span class="top-wine__num" aria-hidden="true">1</span>
+            <h3 class="top-wine__name">Barossa Valley Shiraz</h3>
+            <span class="top-wine__type top-wine__type--red">Red</span>
+            <p class="top-wine__why">Australia's signature grape: bold, plummy, and smooth with a hint of pepper spice. Hard to go wrong.</p>
+            <ul class="top-wine__taste" aria-label="Taste">
+              <li>Bold</li><li>Plum</li><li>Spice</li>
+            </ul>
+            <p class="top-wine__tip"><strong>Shopping tip:</strong> Look for &ldquo;Barossa Valley&rdquo; on the label. &ldquo;Old Vine&rdquo; bottlings come from some of the oldest vines in the world.</p>
+          </li>
+          <li class="top-wine">
+            <span class="top-wine__num" aria-hidden="true">2</span>
+            <h3 class="top-wine__name">Margaret River Chardonnay</h3>
+            <span class="top-wine__type top-wine__type--white">White</span>
+            <p class="top-wine__why">Western Australia's star white: refined and mineral rather than heavy and buttery.</p>
+            <ul class="top-wine__taste" aria-label="Taste">
+              <li>Citrus</li><li>Creamy</li><li>Mineral</li>
+            </ul>
+            <p class="top-wine__tip"><strong>Shopping tip:</strong> Look for &ldquo;Margaret River&rdquo; on the label. The region is also known for elegant Cabernet Sauvignon.</p>
+          </li>
+          <li class="top-wine">
+            <span class="top-wine__num" aria-hidden="true">3</span>
+            <h3 class="top-wine__name">Hunter Valley Semillon</h3>
+            <span class="top-wine__type top-wine__type--white">White</span>
+            <p class="top-wine__why">A uniquely Australian style: lean and zesty when young, then honeyed and complex with age.</p>
+            <ul class="top-wine__taste" aria-label="Taste">
+              <li>Lemon</li><li>Fresh</li><li>Honey</li>
+            </ul>
+            <p class="top-wine__tip"><strong>Shopping tip:</strong> Buy a young bottle for crisp citrus, or an older vintage if you want toasty, honeyed flavors.</p>
+          </li>
+          <li class="top-wine">
+            <span class="top-wine__num" aria-hidden="true">4</span>
+            <h3 class="top-wine__name">Tasmanian Sparkling</h3>
+            <span class="top-wine__type top-wine__type--sparkling">Sparkling</span>
+            <p class="top-wine__why">Tasmania's cool climate produces some of the Southern Hemisphere's finest traditional-method bubbles, often compared to Champagne.</p>
+            <ul class="top-wine__taste" aria-label="Taste">
+              <li>Citrus</li><li>Toasty</li><li>Crisp</li>
+            </ul>
+            <p class="top-wine__tip"><strong>Shopping tip:</strong> Look for &ldquo;Tasmania&rdquo; plus &ldquo;traditional method&rdquo; or &ldquo;m&eacute;thode traditionnelle&rdquo; on the label.</p>
+          </li>
+          <li class="top-wine">
+            <span class="top-wine__num" aria-hidden="true">5</span>
+            <h3 class="top-wine__name">Australian Tawny</h3>
+            <span class="top-wine__type top-wine__type--fortified">Fortified</span>
+            <p class="top-wine__why">South Australia has a long tradition of aged fortified wines, and they're often excellent value for the quality.</p>
+            <ul class="top-wine__taste" aria-label="Taste">
+              <li>Caramel</li><li>Nutty</li><li>Smooth</li>
+            </ul>
+            <p class="top-wine__tip"><strong>Shopping tip:</strong> Australia no longer uses the word &ldquo;Port,&rdquo; so look for &ldquo;Tawny&rdquo; and an age statement such as &ldquo;10-Year.&rdquo;</p>
+          </li>
+        </ol>
       </div>
     </div>
   </section>
 
-  <!-- Notable Australian Wines -->
-  <section id="off-base" class="section section--alt">
+  <!-- 2. General Information -->
+  <section id="general-info" class="section section--alt">
     <div class="container">
-      <h2>Australian Wines to Look For</h2>
+      <h2>General Info</h2>
+      <p>Wine grapes were first brought to Australia by European settlers in the late 1700s and early 1800s, who transported cuttings from famous regions in France, Spain, and Germany to plant new vineyards. Over time, these grapes adapted well to Australia's sunny climate and diverse landscapes, producing wines known for bright fruit flavors and smooth textures.</p>
+      <p>Uniquely, South Australia was never affected by the devastating Phylloxera vine louse that destroyed most European vineyards in the late 1800s. Because of this, some vineyards still grow ungrafted vines that are genetically very close to the original European plantings &mdash; and are some of the oldest in the world.</p>
+      <p>Most of Australia is too hot and dry for fine wine, so the best regions are in the cooler south: South Australia (Barossa, Clare Valley, Adelaide Hills), Victoria, New South Wales (Hunter Valley), Western Australia (Margaret River), and the island of Tasmania. Warm, sunny regions give ripe, generous reds like Barossa Shiraz, while cooler spots like Tasmania and the Adelaide Hills make crisp whites and sparkling wine.</p>
+      <p>Australian labels usually name the grape, which makes shopping easy. Prices run from very cheap supermarket brands to world-class bottles. For the best experience, look for a named region on the label rather than just &ldquo;South Eastern Australia.&rdquo;</p>
+    </div>
+  </section>
+
+  <!-- 3. Suggested Wines to Buy -->
+  <section id="wines-to-buy" class="section">
+    <div class="container">
+      <h2>Suggested Wines to Buy</h2>
+
+      <h3>On-Base Recommendations &ndash; Class 6 / BX</h3>
+      <p class="section-intro">Look for the styles in <a href="#top-wines">What to Buy in Australia</a> at your Class 6 or BX. Australian Shiraz is the one you're most likely to find.</p>
+
+      <div id="off-base">
+      <h3>Off-Base Recommendations</h3>
       <p>These bottles represent Australia's best across all styles &mdash; from world-famous Barossa Shiraz to elegant Tasmanian sparkling and rare fortified tawnies. Worth seeking out at bottle shops or ordering online.</p>
 
       <div class="wine-table-wrap">
@@ -194,31 +247,27 @@
           </tbody>
         </table>
       </div>
+      <p class="table-note">How these connect to the top picks: Penfolds and Torbreck are Barossa Shiraz (#1); Leeuwin Estate is Margaret River Chardonnay (#2); Tyrrell's is Hunter Valley Semillon (#3); Jansz and Arras are Tasmanian sparkling (#4); Yalumba and Seppeltsfield are aged tawnies (#5). Vasse Felix, Grosset, and Shaw + Smith are bonus picks from Margaret River, Clare Valley, and Adelaide Hills.</p>
+      </div>
     </div>
   </section>
 
-  <!-- Educational Content -->
-  <section id="education" class="section">
+  <!-- 4. Regional Wine Map -->
+  <section id="map" class="section section--alt">
     <div class="container">
-      <h2>General Info</h2>
-      <p>Wine grapes were first brought to Australia by European settlers in the late 1700s and early 1800s, who transported cuttings from famous regions in France, Spain, and Germany to plant new vineyards. Over time, these grapes adapted well to Australia's sunny climate and diverse landscapes, producing wines known for bright fruit flavors and smooth textures.</p>
-      <p>Uniquely, South Australia was never affected by the devastating Phylloxera vine louse that destroyed most European vineyards in the late 1800s. Because of this, some vineyards still grow ungrafted vines that are genetically very close to the original European plantings &mdash; and are some of the oldest in the world.</p>
-
-      <div class="edu-block">
-        <h3>Shiraz or Syrah?</h3>
-        <p>Shiraz is the Australian way of saying Syrah &mdash; it's the same grape but with an Aussie accent. While the grape is identical, the different names help signal whether the wine leans toward a more Old World, earthy style (Syrah) or a bolder, fruit-driven style (Shiraz). Syrah is the traditional French name, most associated with the Rh&ocirc;ne Valley in France.</p>
-        <p>Shiraz is Australia's signature grape and one of the wines that put the country on the global wine map. Australian Shiraz is known for being <strong>bold, smooth, and full of flavor</strong>, often showing notes of blackberry, plum, and a hint of peppery spice. Many of the vines in South Australia are also some of the oldest in the world, producing wines with incredible depth and character. Even if you're new to wine, Shiraz is easy to enjoy because it's rich, balanced, and pairs well with a wide variety of foods &mdash; from grilled meats to hearty dishes.</p>
-      </div>
-
-      <!-- Region Map -->
-      <h2 style="margin-top:3rem;">Region &amp; Grape Overview</h2>
-
+      <h2>Australia's Wine Regions</h2>
       <div class="map-section">
         <div class="map-wrap">
           <img src="images/australia-wine-regions-map.jpg" alt="Map of Australian wine regions including Barossa Valley, Margaret River, Hunter Valley, Clare Valley, and Tasmania" class="content-image">
         </div>
       </div>
+    </div>
+  </section>
 
+  <!-- 5. Grape Breakdown -->
+  <section id="grapes" class="section">
+    <div class="container">
+      <h2>Grape Breakdown</h2>
       <div class="pie-chart-section">
         <div class="pie-chart-wrap">
           <h3>Most Common Grapes in Australia</h3>
@@ -246,11 +295,32 @@
           </div>
         </div>
       </div>
+      <p class="table-note">Share of grapes grown in Australia. The original source didn't say whether this is vineyard area or production volume, so treat the percentages as approximate.</p>
+    </div>
+  </section>
+
+  <!-- 6. Educational Content -->
+  <section id="learn" class="section section--alt">
+    <div class="container">
+      <h2>Learn: Shiraz vs. Syrah &amp; Australian Tawny</h2>
+      <div id="education">
+      <div class="edu-block">
+        <h3>Shiraz or Syrah?</h3>
+        <p>Shiraz is the Australian way of saying Syrah &mdash; it's the same grape but with an Aussie accent. While the grape is identical, the different names help signal whether the wine leans toward a more Old World, earthy style (Syrah) or a bolder, fruit-driven style (Shiraz). Syrah is the traditional French name, most associated with the Rh&ocirc;ne Valley in France.</p>
+        <p>Shiraz is Australia's signature grape and one of the wines that put the country on the global wine map. Australian Shiraz is known for being <strong>bold, smooth, and full of flavor</strong>, often showing notes of blackberry, plum, and a hint of peppery spice. Many of the vines in South Australia are also some of the oldest in the world, producing wines with incredible depth and character. Even if you're new to wine, Shiraz is easy to enjoy because it's rich, balanced, and pairs well with a wide variety of foods &mdash; from grilled meats to hearty dishes.</p>
+      </div>
+
+      <div class="edu-block">
+        <h3>Why Australia Says &ldquo;Tawny,&rdquo; Not &ldquo;Port&rdquo;</h3>
+        <p>Australia has made rich, sweet fortified wines for well over a century, and they used to be sold as &ldquo;Port.&rdquo; Under a wine agreement with the European Union, Australia stopped using European place names like Port and Sherry on its labels. Today the same style is sold as <strong>Tawny</strong>.</p>
+        <p>An age statement like &ldquo;10-Year&rdquo; tells you roughly how long the blend has spent aging in barrel, which is where the caramel, toffee, and nutty flavors come from.</p>
+      </div>
+      </div>
     </div>
   </section>
 
   <!-- Explore Other Regions -->
-  <section class="section section--alt">
+  <section class="section">
     <div class="container text-center">
       <h2>Explore Other Regions</h2>
       <div class="region-subnav">

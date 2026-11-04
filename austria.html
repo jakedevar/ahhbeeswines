@@ -59,47 +59,100 @@
     <a href="index.html">&larr; Back to All Regions</a>
   </div>
 
-  <!-- Top 3 / Look for at Ramstein -->
-  <section id="quick-picks" class="section">
-    <div class="container">
-      <h2>Look for at Ramstein</h2>
-      <p>Austria's top 3 grapes to seek out at the Class 6 BX or nearby shops. If you see any of these, grab them.</p>
+  <nav class="container" aria-label="On this page">
+    <ul class="page-jump">
+      <li><a href="#top-wines">Top Wines</a></li>
+      <li><a href="#general-info">General Info</a></li>
+      <li><a href="#wines-to-buy">Wines to Buy</a></li>
+      <li><a href="#map">Map</a></li>
+      <li><a href="#grapes">Grapes</a></li>
+      <li><a href="#learn">Learn</a></li>
+    </ul>
+  </nav>
 
-      <div class="wine-table-wrap">
-        <table class="wine-table">
-          <thead>
-            <tr class="wine-table__header-row table-header--austria">
-              <th>Category</th>
-              <th>Grape</th>
-              <th>What to Expect</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><strong>White Wine</strong></td>
-              <td class="varietal--green">Gr&uuml;ner Veltliner</td>
-              <td>Austria's flagship &mdash; crisp, mineral-driven with signature white pepper spice</td>
-            </tr>
-            <tr>
-              <td><strong>White Wine</strong></td>
-              <td class="varietal--yellow">Riesling (trocken / Dry)</td>
-              <td>Typically dry, structured, and intensely expressive of site</td>
-            </tr>
-            <tr>
-              <td><strong>Red Wine</strong></td>
-              <td class="varietal--red">Blaufr&auml;nkisch</td>
-              <td>Earthy, dark cherry, bright acidity, peppery edge &mdash; surprisingly serious</td>
-            </tr>
-          </tbody>
-        </table>
+  <!-- 1. Top Wines to Look For -->
+  <section id="top-wines" class="section">
+    <div class="container">
+      <h2>What to Buy in Austria</h2>
+      <p class="section-intro">Look for these at Ramstein &mdash; the Class 6 BX or nearby shops. If you see any of these, grab them.</p>
+      <div id="quick-picks">
+        <ol class="top-wines">
+          <li class="top-wine">
+            <span class="top-wine__num" aria-hidden="true">1</span>
+            <h3 class="top-wine__name">Gr&uuml;ner Veltliner</h3>
+            <span class="top-wine__type top-wine__type--white">White</span>
+            <p class="top-wine__why">Austria's flagship native grape and its most widely planted. Crisp and mineral-driven, with a signature white pepper spice.</p>
+            <ul class="top-wine__taste" aria-label="Taste">
+              <li>Crisp</li><li>Peppery</li><li>Mineral</li>
+            </ul>
+            <p class="top-wine__tip"><strong>Shopping tip:</strong> Look for Wachau, Kamptal, or Kremstal on the label. In the Wachau, &ldquo;Federspiel&rdquo; is a lighter everyday style and &ldquo;Smaragd&rdquo; the richest.</p>
+          </li>
+          <li class="top-wine">
+            <span class="top-wine__num" aria-hidden="true">2</span>
+            <h3 class="top-wine__name">Riesling (trocken / Dry)</h3>
+            <span class="top-wine__type top-wine__type--white">White</span>
+            <p class="top-wine__why">Typically dry, structured, and intensely expressive of site. A great pick if you've only had sweeter German Riesling.</p>
+            <ul class="top-wine__taste" aria-label="Taste">
+              <li>Lime</li><li>Slate</li><li>Focused</li>
+            </ul>
+            <p class="top-wine__tip"><strong>Shopping tip:</strong> Most Austrian Riesling is made dry. Look for the Wachau, Kamptal, or Kremstal along the Danube.</p>
+          </li>
+          <li class="top-wine">
+            <span class="top-wine__num" aria-hidden="true">3</span>
+            <h3 class="top-wine__name">Blaufr&auml;nkisch</h3>
+            <span class="top-wine__type top-wine__type--red">Red</span>
+            <p class="top-wine__why">Austria's premier red: earthy, dark cherry, bright acidity, and a peppery edge. Surprisingly serious, with excellent aging potential.</p>
+            <ul class="top-wine__taste" aria-label="Taste">
+              <li>Dark Cherry</li><li>Peppery</li><li>Earthy</li>
+            </ul>
+            <p class="top-wine__tip"><strong>Shopping tip:</strong> Look for Burgenland, especially &ldquo;Mittelburgenland.&rdquo; In Germany the same grape is called Lemberger.</p>
+          </li>
+          <li class="top-wine">
+            <span class="top-wine__num" aria-hidden="true">4</span>
+            <h3 class="top-wine__name">Zweigelt</h3>
+            <span class="top-wine__type top-wine__type--red">Red</span>
+            <p class="top-wine__why">Austria's most widely planted red and the one you'll see most often outside Austria. Easy-drinking, fruit-forward, and great value.</p>
+            <ul class="top-wine__taste" aria-label="Taste">
+              <li>Cherry</li><li>Soft</li><li>Juicy</li>
+            </ul>
+            <p class="top-wine__tip"><strong>Shopping tip:</strong> A safe, budget-friendly red for a casual dinner. Try it slightly chilled.</p>
+          </li>
+          <li class="top-wine">
+            <span class="top-wine__num" aria-hidden="true">5</span>
+            <h3 class="top-wine__name">Neusiedlersee Sweet Wines</h3>
+            <span class="top-wine__type top-wine__type--sweet">Sweet</span>
+            <p class="top-wine__why">The misty lakeside vineyards of Burgenland make some of the world's great dessert wines, with honeyed botrytis richness.</p>
+            <ul class="top-wine__taste" aria-label="Taste">
+              <li>Honeyed</li><li>Apricot</li><li>Lush</li>
+            </ul>
+            <p class="top-wine__tip"><strong>Shopping tip:</strong> Look for Beerenauslese, Trockenbeerenauslese, or &ldquo;Ruster Ausbruch&rdquo; on the label. These usually come in half bottles (375ml).</p>
+          </li>
+        </ol>
       </div>
     </div>
   </section>
 
-  <!-- Wine Recommendations -->
-  <section id="off-base" class="section section--alt">
+  <!-- 2. General Information -->
+  <section id="general-info" class="section section--alt">
     <div class="container">
-      <h2>Austrian Wines to Look For</h2>
+      <h2>General Info</h2>
+      <p>Like Germany, Austria produces roughly two-thirds white wine. Gr&uuml;ner Veltliner is the country's flagship native grape, known for producing crisp, mineral-driven wines with signature white pepper spice. Austrian Riesling is also exceptional &mdash; typically dry, structured, and intensely expressive of site.</p>
+      <p>Austrian wines are often described as spicy and seductive, especially when compared to other European styles. That signature spice shows up in both whites and reds.</p>
+      <p>Almost all of Austria's vineyards are in the east of the country: Nieder&ouml;sterreich (Lower Austria) along the Danube, Burgenland near the Hungarian border, Steiermark (Styria) in the south, and Vienna itself. Warm days and cool nights help the grapes keep fresh acidity, and the humid area around Lake Neusiedl is ideal for sweet botrytis wines.</p>
+      <p>Quality is high across the board, and everyday Gr&uuml;ner Veltliner and Zweigelt are good value. Top Wachau whites and serious Blaufr&auml;nkisch cost more but are worth it for a special bottle.</p>
+    </div>
+  </section>
+
+  <!-- 3. Suggested Wines to Buy -->
+  <section id="wines-to-buy" class="section">
+    <div class="container">
+      <h2>Suggested Wines to Buy</h2>
+
+      <h3>On-Base Recommendations &ndash; Class 6 / BX</h3>
+      <p class="section-intro">Look for the grapes in <a href="#top-wines">What to Buy in Austria</a> at the Ramstein Class 6 BX.</p>
+
+      <div id="off-base">
+      <h3>Off-Base Recommendations</h3>
       <p>These bottles showcase Austria's best &mdash; from everyday Zweigelt to age-worthy Wachau Gr&uuml;ner Veltliner. Worth seeking out at wine shops near Ramstein or ordering online.</p>
 
       <div class="wine-table-wrap">
@@ -187,32 +240,27 @@
           </tbody>
         </table>
       </div>
+      <p class="table-note">How these connect to the top picks: Dom&auml;ne Wachau, Br&uuml;ndlmayer, and F.X. Pichler are Gr&uuml;ner Veltliner (#1); Prager is Riesling (#2); Heinrich and Moric are Blaufr&auml;nkisch (#3); Lenz Moser is Zweigelt (#4); Kracher is a Neusiedlersee sweet wine (#5).</p>
+      </div>
     </div>
   </section>
 
-  <!-- Educational Content -->
-  <section id="education" class="section">
+  <!-- 4. Regional Wine Map -->
+  <section id="map" class="section section--alt">
     <div class="container">
-      <h2>General Info</h2>
-      <p>Like Germany, Austria produces roughly two-thirds white wine. Gr&uuml;ner Veltliner is the country's flagship native grape, known for producing crisp, mineral-driven wines with signature white pepper spice. Austrian Riesling is also exceptional &mdash; typically dry, structured, and intensely expressive of site.</p>
-      <p>Austrian wines are often described as spicy and seductive, especially when compared to other European styles. That signature spice shows up in both whites and reds.</p>
-
-      <div class="edu-block">
-        <h3>Austrians Love Their Wine</h3>
-        <p>Blaufr&auml;nkisch is Austria's premier red grape, producing wines with earthy undertones, bright acidity, dark cherry fruit, and a peppery edge. The structure can be surprisingly serious, with excellent aging potential.</p>
-        <p>A wine shop owner once told me that Austrian Blaufr&auml;nkisch is so good they don't need to export much of them &mdash; locals happily keep them to themselves. Most red wines that are exported seem to be Zweigelt, an easy drinking table wine.</p>
-        <p>And uniquely, the city of Vienna maintains its own commercial vineyards, making it one of the only capital cities in the world with significant urban wine production.</p>
-      </div>
-
-      <!-- Region Map -->
-      <h2 style="margin-top:3rem;">Region &amp; Grape Overview</h2>
-
+      <h2>Austria's Wine Regions</h2>
       <div class="map-section">
         <div class="map-wrap">
           <img src="images/austria-wine-regions-map.jpg" alt="Map of Austrian wine regions including Wachau, Kamptal, Burgenland, Steiermark, and Wien" class="content-image">
         </div>
       </div>
+    </div>
+  </section>
 
+  <!-- 5. Grape Breakdown -->
+  <section id="grapes" class="section">
+    <div class="container">
+      <h2>Grape Breakdown</h2>
       <div class="pie-chart-section">
         <div class="pie-chart-wrap">
           <h3>Most Common Grapes in Austria</h3>
@@ -239,11 +287,34 @@
           </div>
         </div>
       </div>
+      <p class="table-note">Share of grapes grown in Austria. The original source didn't say whether this is vineyard area or production volume, so treat the percentages as approximate.</p>
+    </div>
+  </section>
+
+  <!-- 6. Educational Content -->
+  <section id="learn" class="section section--alt">
+    <div class="container">
+      <h2>Learn: Austria's Grapes, Labels &amp; Vienna's Vineyards</h2>
+      <div id="education">
+        <div class="edu-block">
+          <h3>Austrians Love Their Wine</h3>
+          <p>Blaufr&auml;nkisch is Austria's premier red grape, producing wines with earthy undertones, bright acidity, dark cherry fruit, and a peppery edge. The structure can be surprisingly serious, with excellent aging potential.</p>
+          <p>A wine shop owner once told me that Austrian Blaufr&auml;nkisch is so good they don't need to export much of them &mdash; locals happily keep them to themselves. Most red wines that are exported seem to be Zweigelt, an easy drinking table wine.</p>
+          <p>And uniquely, the city of Vienna maintains its own commercial vineyards, making it one of the only capital cities in the world with significant urban wine production.</p>
+        </div>
+
+        <div class="edu-block">
+          <h3>Reading an Austrian Wine Label</h3>
+          <p><strong>DAC</strong> stands for <em>Districtus Austriae Controllatus</em>. It means the wine comes from a named region and is made in that region's classic style, for example &ldquo;Kamptal DAC&rdquo; or &ldquo;Mittelburgenland DAC.&rdquo;</p>
+          <p><strong>Wachau's three styles:</strong> Wachau producers use their own terms for dry whites, from lightest to richest: <strong>Steinfeder</strong>, <strong>Federspiel</strong>, and <strong>Smaragd</strong>.</p>
+          <p><strong>Gemischter Satz</strong> is a field blend: several grape varieties grown, picked, and fermented together from one vineyard. It's Vienna's traditional wine.</p>
+        </div>
+      </div>
     </div>
   </section>
 
   <!-- Explore Other Regions -->
-  <section class="section section--alt">
+  <section class="section">
     <div class="container text-center">
       <h2>Explore Other Regions</h2>
       <div class="region-subnav">

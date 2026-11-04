@@ -1603,6 +1603,144 @@ p {
   }
 }
 
+/* ---------- Top 3–5 Wines to Look For (shopping cards) ---------- */
+.page--region { --region-accent: #7b2d42; }
+.page--california  { --region-accent: #5a8a2e; }
+.page--washington  { --region-accent: #2a6b7c; }
+.page--spain       { --region-accent: #c0392b; }
+.page--crete       { --region-accent: #2a7c6b; }
+.page--germany     { --region-accent: #5a7a3a; }
+.page--portugal    { --region-accent: #c0665a; }
+.page--austria     { --region-accent: #7b2d6b; }
+.page--australia   { --region-accent: #b8702a; }
+.page--new-zealand { --region-accent: #2a7b5e; }
+.page--georgia     { --region-accent: #8b4a28; }
+
+.top-wines {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.1rem;
+  margin: 1.5rem 0 0.5rem;
+  padding: 0;
+  list-style: none;
+}
+
+.top-wine {
+  position: relative;
+  background: #fff;
+  border-radius: 10px;
+  border-top: 5px solid var(--region-accent);
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+  padding: 1.2rem 1.3rem 1.1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.top-wine__num {
+  position: absolute;
+  top: -0.9rem;
+  right: 1rem;
+  width: 1.8rem;
+  height: 1.8rem;
+  border-radius: 50%;
+  background: var(--region-accent);
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.top-wine__name {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.2rem;
+  line-height: 1.25;
+  margin: 0;
+  color: #2c2c2c;
+  text-align: left;
+}
+
+.top-wine__type {
+  display: inline-block;
+  align-self: flex-start;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 0.2rem 0.6rem;
+  border-radius: 20px;
+  background: #f0edea;
+  color: #555;
+}
+
+.top-wine__type--red       { background: #f6dede; color: #8b1a1a; }
+.top-wine__type--white     { background: #f7f1d4; color: #6b5a12; }
+.top-wine__type--rose      { background: #fbe3ec; color: #9b2c5a; }
+.top-wine__type--sparkling { background: #e3eef7; color: #24527a; }
+.top-wine__type--sweet     { background: #fbeedd; color: #8a5414; }
+.top-wine__type--fortified { background: #ece0ee; color: #5e2a6b; }
+.top-wine__type--orange    { background: #fbe6d4; color: #8a4414; }
+
+.top-wine__why {
+  font-size: 0.93rem;
+  margin: 0;
+}
+
+.top-wine__taste {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.top-wine__taste li {
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 0.15rem 0.55rem;
+  border-radius: 4px;
+  border: 1px solid #e2d6cf;
+  color: #555;
+}
+
+.top-wine__tip {
+  margin: auto 0 0;
+  font-size: 0.86rem;
+  background: #faf7f4;
+  border-left: 3px solid var(--region-accent);
+  padding: 0.5rem 0.7rem;
+  border-radius: 0 6px 6px 0;
+}
+
+.top-wine__tip strong {
+  color: var(--region-accent);
+}
+
+.review-flag {
+  font-size: 0.85rem;
+  color: #6a5a4a;
+  background: #fff8e6;
+  border: 1px dashed #e0c070;
+  border-radius: 6px;
+  padding: 0.6rem 0.9rem;
+  max-width: 72ch;
+  margin: 1rem auto;
+}
+
+.page--region .page-jump a:hover,
+.page--region .page-jump a:focus-visible {
+  border-color: var(--region-accent);
+  color: var(--region-accent);
+}
+
+@media (max-width: 480px) {
+  .top-wines { grid-template-columns: 1fr; gap: 1.3rem; }
+  .top-wine { padding: 1.1rem 1.1rem 1rem; }
+}
+
 /* ---------- Winery Table ---------- */
 .winery-table {
   width: 100%;
