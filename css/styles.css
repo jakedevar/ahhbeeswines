@@ -1001,6 +1001,193 @@ p {
 .info-card--teal    { border-top: 4px solid #1abc9c; }
 .info-card--red     { border-top: 4px solid #c0392b; }
 
+/* ---------- On-Page Jump Links ---------- */
+.page-jump {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  justify-content: center;
+  margin: 0 auto 1rem;
+  padding: 0;
+  list-style: none;
+}
+
+.page-jump a {
+  display: inline-block;
+  padding: 0.4rem 1rem;
+  border-radius: 20px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  background: #fff;
+  border: 2px solid #e2d6cf;
+  color: #555;
+  transition: border-color 0.2s, color 0.2s;
+}
+
+.page-jump a:hover,
+.page-jump a:focus-visible {
+  border-color: #7b2d42;
+  color: #7b2d42;
+}
+
+.page--portugal .page-jump a:hover,
+.page--portugal .page-jump a:focus-visible {
+  border-color: #c0665a;
+  color: #a4473b;
+}
+
+.page--region section[id] {
+  scroll-margin-top: 80px;
+}
+
+.section-intro {
+  max-width: 72ch;
+  margin: 0 auto 1.5rem;
+  text-align: center;
+}
+
+/* Narrow tables (2–3 short columns) don't need the wide min-width */
+.wine-table--compact {
+  min-width: 0;
+}
+
+.table-note {
+  font-size: 0.88rem;
+  color: #666;
+  max-width: 72ch;
+  margin: -1.5rem auto 2rem;
+}
+
+/* ---------- Region Profiles (card grid) ---------- */
+.region-profiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+  margin: 2rem 0;
+}
+
+.region-profile {
+  background: #fff;
+  border-radius: 10px;
+  border-top: 4px solid #c0665a;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+  padding: 1.5rem 1.6rem;
+}
+
+.region-profile h3 {
+  color: #7b2d42;
+  margin-bottom: 0.25rem;
+}
+
+.region-profile__tagline {
+  font-style: italic;
+  color: #8a6a5a;
+  font-size: 0.92rem;
+  margin-bottom: 0.9rem;
+}
+
+.region-profile p {
+  font-size: 0.93rem;
+}
+
+.region-profile__facts {
+  margin: 1rem 0 0;
+  font-size: 0.9rem;
+}
+
+.region-profile__facts dt {
+  font-weight: 700;
+  color: #a4473b;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  letter-spacing: 0.05em;
+  margin-top: 0.75rem;
+}
+
+.region-profile__facts dd {
+  margin: 0.15rem 0 0;
+}
+
+/* ---------- Port Aging Visual ---------- */
+.port-aging {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.25rem;
+  margin: 1.5rem 0 1rem;
+}
+
+.port-aging__group {
+  background: #f0edea;
+  border-radius: 8px;
+  padding: 1.2rem 1.4rem;
+  border-top: 4px solid #999;
+}
+
+.port-aging__group--ruby  { border-top-color: #8b1a2b; }
+.port-aging__group--tawny { border-top-color: #b5713a; }
+.port-aging__group--other { border-top-color: #d9a8a0; }
+
+.port-aging__title {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-bottom: 0.2rem;
+}
+
+.port-aging__how {
+  font-size: 0.85rem;
+  color: #555;
+  margin-bottom: 0.6rem;
+}
+
+.port-aging__meter {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #777;
+  margin-bottom: 0.8rem;
+}
+
+.port-aging__bar {
+  height: 8px;
+  border-radius: 4px;
+  background: #ddd5cf;
+  margin-top: 0.3rem;
+  overflow: hidden;
+}
+
+.port-aging__bar span {
+  display: block;
+  height: 100%;
+  border-radius: 4px;
+}
+
+.port-aging__group--ruby  .port-aging__bar span { background: #8b1a2b; }
+.port-aging__group--tawny .port-aging__bar span { background: #b5713a; }
+.port-aging__group--other .port-aging__bar span { background: #d9a8a0; }
+
+.port-aging__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-size: 0.88rem;
+}
+
+.port-aging__list li {
+  padding: 0.45rem 0;
+  border-top: 1px solid #e0d8d2;
+}
+
+.port-aging__list strong {
+  display: block;
+}
+
+.port-aging__list span {
+  color: #666;
+  font-size: 0.82rem;
+}
+
 /* ---------- Winery Table ---------- */
 .winery-table {
   width: 100%;
