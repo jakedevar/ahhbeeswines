@@ -1036,6 +1036,12 @@ p {
   color: #a4473b;
 }
 
+.page--california .page-jump a:hover,
+.page--california .page-jump a:focus-visible {
+  border-color: #5a8a2e;
+  color: #44691f;
+}
+
 .page--region section[id] {
   scroll-margin-top: 80px;
 }
@@ -1106,6 +1112,118 @@ p {
 
 .region-profile__facts dd {
   margin: 0.15rem 0 0;
+}
+
+.page--california .region-profile { border-top-color: #5a8a2e; }
+.page--california .region-profile__facts dt { color: #44691f; }
+.page--california .region-profile__tagline { color: #7a6a4a; }
+
+/* ---------- Climate Comparison (warm vs cool) ---------- */
+.climate-compare {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.25rem;
+  margin: 1.5rem 0 1rem;
+}
+
+.climate-card {
+  background: #f0edea;
+  border-radius: 8px;
+  padding: 1.2rem 1.4rem;
+  border-top: 4px solid #999;
+}
+
+.climate-card--warm { border-top-color: #e07b2e; }
+.climate-card--cool { border-top-color: #2a6b7c; }
+
+.climate-card__title {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-bottom: 0.2rem;
+}
+
+.climate-card__example {
+  font-size: 0.85rem;
+  color: #555;
+  font-style: italic;
+  margin-bottom: 0.8rem;
+}
+
+.climate-meter {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #777;
+  margin-bottom: 0.65rem;
+}
+
+.climate-meter__bar {
+  height: 8px;
+  border-radius: 4px;
+  background: #ddd5cf;
+  margin-top: 0.3rem;
+  overflow: hidden;
+}
+
+.climate-meter__bar span {
+  display: block;
+  height: 100%;
+  border-radius: 4px;
+}
+
+.climate-card--warm .climate-meter__bar span { background: #e07b2e; }
+.climate-card--cool .climate-meter__bar span { background: #2a6b7c; }
+
+.climate-card__glass {
+  font-size: 0.88rem;
+  border-top: 1px solid #e0d8d2;
+  padding-top: 0.6rem;
+  margin-top: 0.8rem;
+}
+
+/* ---------- Expandable Learn-More / Glossary ---------- */
+.learn-more {
+  background: #faf8f5;
+  border: 1px solid #e8e0d8;
+  border-radius: 8px;
+  margin: 0.75rem 0;
+  padding: 0 1.25rem;
+}
+
+.learn-more summary {
+  cursor: pointer;
+  font-weight: 700;
+  padding: 0.85rem 0;
+  color: #4a3728;
+}
+
+.page--california .learn-more summary:hover { color: #44691f; }
+
+.learn-more[open] summary {
+  border-bottom: 1px solid #e8e0d8;
+  margin-bottom: 0.75rem;
+}
+
+.learn-more dl,
+.learn-more ul,
+.learn-more p {
+  font-size: 0.93rem;
+  margin-bottom: 1rem;
+}
+
+.learn-more dt {
+  font-weight: 700;
+  margin-top: 0.6rem;
+}
+
+.learn-more dd {
+  margin: 0.1rem 0 0;
+}
+
+.learn-more li {
+  margin-bottom: 0.4rem;
 }
 
 /* ---------- Port Aging Visual ---------- */
