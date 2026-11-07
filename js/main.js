@@ -46,6 +46,17 @@ document.addEventListener('DOMContentLoaded', function () {
   }, { passive: true });
 })();
 
+// Open a collapsed <details> section when a link points to it (e.g. Italy map links)
+(function () {
+  function openTarget() {
+    if (!location.hash) return;
+    var el = document.getElementById(location.hash.slice(1));
+    if (el && el.tagName === 'DETAILS') el.open = true;
+  }
+  window.addEventListener('hashchange', openTarget);
+  document.addEventListener('DOMContentLoaded', openTarget);
+})();
+
 // Dropdown toggle for touch devices
 (function () {
   var dropdown = document.querySelector('.nav__dropdown');

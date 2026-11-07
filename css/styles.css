@@ -2326,3 +2326,100 @@ button:focus-visible {
     box-shadow: none;
   }
 }
+
+/* ---------- Italy page ---------- */
+.page--italy { background-image: url('../images/italy-tuscany-banner.jpg'); --region-accent: #2e6b4a; }
+.table-header--italy { background: #2e6b4a; }
+.table-header--italy-alt { background: #9c2b2b; }
+.table-header--italy-gold { background: #8a6a1a; }
+.wine-table:has(.table-header--italy) tbody td:first-child { border-left-color: #2e6b4a; }
+.wine-table:has(.table-header--italy-alt) tbody td:first-child { border-left-color: #9c2b2b; }
+.wine-table:has(.table-header--italy-gold) tbody td:first-child { border-left-color: #8a6a1a; }
+.page--italy .edu-block { border-left-color: #2e6b4a; }
+.page--italy .section > .container:not(.text-center) > h2::after { background: #2e6b4a; }
+.page--italy .region-profile { border-top-color: #2e6b4a; }
+.page--italy .region-profile__facts dt { color: #2e6b4a; }
+.page--italy .learn-more summary:hover { color: #2e6b4a; }
+.page--italy .label-demo__num { background: #9c2b2b; }
+
+.top-wine__grape,
+.top-wine__price {
+  font-size: 0.86rem;
+  margin: 0;
+  color: #555;
+}
+.top-wine__grape strong,
+.top-wine__price strong { color: #2c2c2c; }
+
+.italy-zone {
+  background: var(--region-accent);
+  color: #fff;
+  text-align: center;
+  padding: 2.25rem 1rem;
+}
+.page--region .italy-zone h2 { color: #fff; margin-bottom: 0.4rem; }
+.page--region .italy-zone h2::after { background: #fff; }
+.page--region .italy-zone p { color: #f1f1ea; max-width: 72ch; margin: 0 auto 1rem; }
+.italy-zone .page-jump a { background: rgba(255,255,255,0.95); }
+
+.italy-region__title {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 0.2rem;
+}
+.page--region .italy-region__tagline {
+  text-align: center;
+  font-style: italic;
+  color: #6b6b6b;
+  margin-bottom: 1.5rem;
+}
+.italy-subhead {
+  margin-top: 2.5rem;
+  text-align: center;
+}
+.back-to-menu {
+  text-align: center;
+  font-size: 0.88rem;
+  margin-top: 1.5rem;
+}
+
+.gallo-nero {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  max-width: 560px;
+  margin: 1.5rem auto;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+  padding: 1rem 1.25rem;
+}
+.gallo-nero__seal {
+  flex: 0 0 auto;
+  width: 4.5rem;
+  height: 4.5rem;
+  border-radius: 50%;
+  background: #fbf8ef;
+  border: 3px solid #9c2b2b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.2rem;
+  line-height: 1;
+}
+.page--region .gallo-nero p { margin: 0; font-size: 0.9rem; text-align: left; }
+
+.warning-callout {
+  max-width: 72ch;
+  margin: 1.5rem auto;
+  background: #fff4f2;
+  border: 2px solid #9c2b2b;
+  border-radius: 8px;
+  padding: 1rem 1.25rem;
+}
+.warning-callout strong { color: #9c2b2b; }
+
+@media (max-width: 768px) {
+  .page--italy .label-demo { grid-template-columns: 1fr; }
+  .italy-region__title { font-size: 1.6rem; }
+}

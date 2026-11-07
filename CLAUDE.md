@@ -24,6 +24,7 @@ ahhbeeswines/
 ├── crete.html          # Crete: Class 6 BX, off-base, winemaker revival, value explainer
 ├── germany.html        # Germany: Class 6 BX, off-base GG Rieslings, sweetness scale
 ├── portugal.html       # Portugal: Lajes Class 6, off-base, Madeira explainer, sweetness scale
+├── italy.html          # Italy: one long page, 17 regions grouped North/Central/South, label + classification guides
 ├── css/
 │   └── styles.css      # All styles: region color themes, tables, pie charts, responsive
 ├── js/
@@ -110,7 +111,7 @@ All wine data comes from Abby's Canva presentation exported as PDF at `~/Downloa
 - [ ] Export Abby's photo from Canva → `images/abby-photo.jpg`
 - [ ] Optionally export region hero banner images from Canva (gradient placeholders work without them)
 - [ ] Add favicon
-- [ ] Italy page (content partially in PDF — region list and map only, no wine tables yet)
+- [x] Italy page (`italy.html`, built Nov 2026: 17 regions in Northern/Central/Southern zones; prices are unverified estimates, grape breakdowns are qualitative lists)
 - [ ] Australia page (mentioned in PDF but no content yet)
 
 ## GitHub
