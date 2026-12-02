@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Discover Wine — Ahh Bee's Wines</title>
+  <meta name="description" content="Learn what you love and explore what you don't know yet. Find a wine you'll like, compare two wines side by side, and see how red wines stack up from light to bold — by Abby deVarennes.">
+  <meta property="og:title" content="Discover Wine — Ahh Bee's Wines">
+  <meta property="og:description" content="Learn what you love. Explore what you don't know. Simple wine tools from Ahh Bee's Wines.">
+  <meta property="og:image" content="https://ahhbeeswines.com/images/abby-devarennes-author-photo.jpg">
+  <meta property="og:url" content="https://ahhbeeswines.com/discover.html">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Discover Wine — Ahh Bee's Wines">
+  <meta name="twitter:description" content="Learn what you love. Explore what you don't know.">
+  <meta name="twitter:image" content="https://ahhbeeswines.com/images/abby-devarennes-author-photo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+</head>
+<body class="page--discover">
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="container">
+      <a href="index.html" class="nav__logo">Ahh Bee's Wines</a>
+      <button class="nav__toggle" aria-label="Toggle menu">&#9776;</button>
+      <ul class="nav__links">
+        <li><a href="index.html">Home</a></li>
+        <li class="nav__dropdown">
+          <a href="index.html#regions" class="nav__dropdown-trigger" aria-haspopup="true" aria-expanded="false">Regions <span class="nav__dropdown-arrow">&#9662;</span></a>
+          <ul class="nav__dropdown-menu">
+            <li><a href="california.html">California</a></li>
+            <li><a href="washington.html">Washington</a></li>
+            <li><a href="spain.html">Spain</a></li>
+            <li><a href="crete.html">Crete</a></li>
+            <li><a href="germany.html">Germany</a></li>
+            <li><a href="portugal.html">Portugal</a></li>
+            <li><a href="italy.html">Italy</a></li>
+            <li><a href="austria.html">Austria</a></li>
+            <li><a href="australia.html">Australia</a></li>
+            <li><a href="new-zealand.html">New Zealand</a></li>
+            <li><a href="georgia.html">Georgia</a></li>
+          </ul>
+        </li>
+        <li><a href="discover.html">Discover</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+  <!-- Hero -->
+  <div class="discover-hero">
+    <div class="container">
+      <h1>Discover Wine</h1>
+      <p class="discover-hero__sub">Learn what you love. Explore what you don&rsquo;t know.</p>
+    </div>
+  </div>
+
+  <!-- Breadcrumb -->
+  <div class="container region-nav">
+    <a href="index.html">&larr; Back to Home</a>
+  </div>
+
+  <div class="container">
+    <ul class="page-jump" aria-label="Jump to section">
+      <li><a href="#try-that">If You Like This</a></li>
+      <li><a href="#compare-wines">Compare Two Wines</a></li>
+      <li><a href="#how-will-i-know">How Will I Know?</a></li>
+      <li><a href="#explore-regions">Explore Regions</a></li>
+    </ul>
+  </div>
+
+  <!-- Intro cards -->
+  <section class="section">
+    <div class="container">
+      <p class="section-intro">Not sure where to start? These tools use the grapes and styles already covered in the regional guides. Pick something you already enjoy and see where to go next.</p>
+      <div class="discover-featured">
+        <a href="#try-that" class="discover-featured__card">
+          <h2>If You Like This, Try That</h2>
+          <p>Name a wine you enjoy and get three ideas for what to try next.</p>
+        </a>
+        <a href="#compare-wines" class="discover-featured__card">
+          <h2>Compare Two Wines</h2>
+          <p>See two wines side by side: body, grip, freshness and sweetness.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- If You Like This, Try That -->
+  <section id="try-that" class="section section--alt">
+    <div class="container">
+      <h2>If You Like This, Try That</h2>
+      <p class="section-intro">Choose a wine you already enjoy. We&rsquo;ll suggest three similar wines and link to the regional guides where you can find them.</p>
+      <div class="dtool__controls">
+        <label for="like-select">I like&hellip;</label>
+        <select id="like-select"></select>
+      </div>
+      <div id="like-results" class="dtool__results" aria-live="polite"></div>
+      <noscript><p class="dtool__note">This tool needs JavaScript turned on to work.</p></noscript>
+    </div>
+  </section>
+
+  <!-- Compare Two Wines -->
+  <section id="compare-wines" class="section">
+    <div class="container">
+      <h2>Compare Two Wines</h2>
+      <p class="section-intro">Pick any two wines to see how they differ. The dots show the typical style from low to high.</p>
+      <div class="dtool__controls dtool__controls--pair">
+        <div>
+          <label for="compare-a">Wine one</label>
+          <select id="compare-a"></select>
+        </div>
+        <div>
+          <label for="compare-b">Wine two</label>
+          <select id="compare-b"></select>
+        </div>
+      </div>
+      <div id="compare-results" class="dtool__results" aria-live="polite"></div>
+      <noscript><p class="dtool__note">This tool needs JavaScript turned on to work.</p></noscript>
+    </div>
+  </section>
+
+  <!-- How will I know what I like? (moved from the homepage) -->
+  <section id="how-will-i-know" class="section section--alt">
+    <div class="container text-center">
+      <h2>How Will I Know What I Like?</h2>
+      <p style="max-width:650px; margin: 0 auto 2rem; color:#6b6b6b;">Wine can feel overwhelming, but it doesn't have to be. Start with what sounds good to you — bold and rich, or light and crisp? This chart shows red wines from lightest to boldest to help you explore.</p>
+
+      <div class="boldness-chart">
+        <div class="boldness-chart__label boldness-chart__label--light">Light Body</div>
+        <ul class="boldness-chart__list">
+          <li>Gamay</li>
+          <li>Pinot Noir</li>
+          <li>Grenache</li>
+          <li>Sangiovese</li>
+          <li>Merlot</li>
+          <li>Zinfandel</li>
+          <li>Cabernet Sauvignon</li>
+          <li>Malbec</li>
+          <li>Syrah / Shiraz</li>
+          <li>Mourv&egrave;dre</li>
+          <li>Petite Sirah</li>
+          <li>Tannat</li>
+        </ul>
+        <div class="boldness-chart__label boldness-chart__label--bold">Full Body</div>
+      </div>
+      <p class="boldness-chart__credit">Inspired by Wine Folly</p>
+
+      <p style="margin-top: 2rem; max-width: 600px; margin-left: auto; margin-right: auto; color: #6b6b6b;">The best way to find what you like? Try a few bottles from different regions and grapes. Start with the "Class 6 BX" picks in each region — they're approachable, affordable, and widely available on base.</p>
+    </div>
+  </section>
+
+  <!-- Explore regions -->
+  <section id="explore-regions" class="section">
+    <div class="container">
+      <h2>Explore the Regions</h2>
+      <p class="section-intro">Every region page has on-base picks, off-base finds and a little local wine knowledge.</p>
+      <ul class="discover-regions">
+        <li><a href="california.html">California</a></li>
+        <li><a href="washington.html">Washington</a></li>
+        <li><a href="spain.html">Spain</a></li>
+        <li><a href="crete.html">Crete</a></li>
+        <li><a href="germany.html">Germany</a></li>
+        <li><a href="portugal.html">Portugal</a></li>
+        <li><a href="italy.html">Italy</a></li>
+        <li><a href="austria.html">Austria</a></li>
+        <li><a href="australia.html">Australia</a></li>
+        <li><a href="new-zealand.html">New Zealand</a></li>
+        <li><a href="georgia.html">Georgia</a></li>
+      </ul>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__brand">Ahh Bee's Wines</div>
+      <p class="footer__tagline">Helping fellow travelers find great wine without overspending.</p>
+      <ul class="footer__links">
+        <li><a href="index.html#regions">Regions</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="discover.html">Discover</a></li>
+      </ul>
+      <p class="footer__copy">&copy; 2026 Abby deVarennes. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/wine-data.js"></script>
+  <script src="js/discover.js"></script>
+</body>
+</html>

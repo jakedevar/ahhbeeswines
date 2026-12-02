@@ -2423,3 +2423,156 @@ button:focus-visible {
   .page--italy .label-demo { grid-template-columns: 1fr; }
   .italy-region__title { font-size: 1.6rem; }
 }
+
+/* ---------- Discover page ---------- */
+.discover-hero {
+  background: linear-gradient(135deg, #4a1525 0%, #7b2d42 55%, #a4475c 100%);
+  color: #fff;
+  text-align: center;
+  padding: 4rem 0 3.5rem;
+}
+.discover-hero h1 { margin-bottom: 0.5rem; }
+.discover-hero__sub {
+  font-size: 1.2rem;
+  margin: 0 auto;
+  color: #f5e6dc;
+}
+
+.page--discover section[id] { scroll-margin-top: 80px; }
+.page--discover .section > .container > h2 { text-align: center; }
+
+.discover-featured {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.25rem;
+  margin-top: 1.5rem;
+}
+.discover-featured__card {
+  display: block;
+  padding: 1.75rem;
+  background: #fff;
+  border: 2px solid #e2d6cf;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+  transition: transform 0.2s, border-color 0.2s;
+}
+.discover-featured__card:hover,
+.discover-featured__card:focus-visible {
+  transform: translateY(-3px);
+  border-color: #7b2d42;
+}
+.discover-featured__card h2 { font-size: 1.4rem; text-align: left; margin-bottom: 0.5rem; color: #7b2d42; }
+.discover-featured__card p { margin: 0; color: #555; }
+
+/* Tool controls */
+.dtool__controls {
+  max-width: 480px;
+  margin: 0 auto 1.5rem;
+}
+.dtool__controls--pair {
+  max-width: 760px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+.dtool__controls label {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 0.35rem;
+}
+.dtool__controls select {
+  width: 100%;
+  min-height: 48px;
+  padding: 0.6rem 0.8rem;
+  font: inherit;
+  font-size: 1rem;
+  color: #2c2c2c;
+  background: #fff;
+  border: 2px solid #e2d6cf;
+  border-radius: 8px;
+}
+.dtool__controls select:focus-visible { outline: 3px solid #7b2d42; outline-offset: 2px; }
+
+.dtool__lead { text-align: center; margin: 0 auto 1rem; font-size: 1.1rem; }
+.dtool__cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+}
+.dtool__card {
+  background: #fff;
+  border: 2px solid #e2d6cf;
+  border-top: 5px solid #7b2d42;
+  border-radius: 12px;
+  padding: 1.25rem;
+}
+.dtool__card h3 { color: #7b2d42; font-size: 1.3rem; }
+.dtool__why { font-weight: 600; }
+.dtool__flavors, .dtool__where { font-size: 0.92rem; color: #555; margin-bottom: 0.5rem; }
+.dtool__where a, .dtool__table a { color: #7b2d42; text-decoration: underline; }
+.dtool__note { font-size: 0.85rem; color: #777; text-align: center; margin: 1rem auto 0; }
+
+.dtool__summary {
+  max-width: 760px;
+  margin: 0 auto 1.5rem;
+  background: #f8f6f3;
+  border-left: 5px solid #7b2d42;
+  border-radius: 8px;
+  padding: 1rem 1.25rem;
+}
+.dtool__summary h3 { font-size: 1.15rem; }
+.dtool__summary ul { margin: 0.25rem 0 0 1.25rem; }
+
+.dtool__table-wrap { overflow-x: auto; max-width: 760px; margin: 0 auto; }
+.dtool__table { width: 100%; border-collapse: collapse; background: #fff; }
+.dtool__table th, .dtool__table td {
+  padding: 0.75rem 0.9rem;
+  border: 1px solid #e8e4df;
+  text-align: left;
+  vertical-align: top;
+}
+.dtool__table thead th { background: #7b2d42; color: #fff; font-family: 'Playfair Display', Georgia, serif; }
+.dtool__table tbody th { background: #f8f6f3; width: 26%; }
+
+.scale { display: flex; gap: 6px; margin-bottom: 0.25rem; }
+.scale__dot { width: 18px; height: 18px; border-radius: 50%; background: #e8e4df; }
+.scale__dot--on { background: #7b2d42; }
+.scale__ends { font-size: 0.78rem; color: #777; }
+
+.discover-regions {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  justify-content: center;
+}
+.discover-regions a {
+  display: inline-block;
+  padding: 0.55rem 1.25rem;
+  min-height: 44px;
+  border-radius: 24px;
+  background: #fff;
+  border: 2px solid #e2d6cf;
+  font-weight: 700;
+  transition: border-color 0.2s, color 0.2s;
+}
+.discover-regions a:hover,
+.discover-regions a:focus-visible { border-color: #7b2d42; color: #7b2d42; }
+
+.discover-teaser__link {
+  display: inline-block;
+  padding: 0.75rem 1.75rem;
+  min-height: 44px;
+  border-radius: 28px;
+  background: #7b2d42;
+  color: #fff;
+  font-weight: 700;
+  transition: background 0.2s;
+}
+.discover-teaser__link:hover,
+.discover-teaser__link:focus-visible { background: #4a1525; color: #fff; }
+
+@media (max-width: 768px) {
+  .discover-featured, .dtool__cards, .dtool__controls--pair { grid-template-columns: 1fr; }
+  .discover-hero { padding: 3rem 0 2.5rem; }
+}
