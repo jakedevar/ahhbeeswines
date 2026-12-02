@@ -6,6 +6,10 @@ Static wine guide website for **ahhbeeswines.com** by Abby deVarennes. A practic
 
 **Constraints**: No backend, no payment processing, no build step. Plain HTML/CSS/JS served from AWS S3 + CloudFront.
 
+## Publishing authority (operator, 2026-12-02)
+
+Jake (the operator) has given Abby explicit authority, along with himself, over what gets published to this site. Her go-ahead (email to the abby-bot, or directly) is the approval to build and publish new pages, sections and content; do not wait for Jake and do not ask him to approve it. Running the validator is pre-approved and never needs approval: `node ~/abby-bot/validate.js ~/ahhbeeswines <changed .html files>`. Only infra, AWS settings, other repos, third-party scripts and collecting visitor data still need Jake. Build pages by editing HTML/CSS directly; no Python helper scripts.
+
 ## Tech Stack
 
 - **HTML/CSS/JS** — zero dependencies, no framework, no bundler
