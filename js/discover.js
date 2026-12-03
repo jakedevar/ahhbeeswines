@@ -16,16 +16,54 @@
     return n;
   }
 
-  function fillSelect(select, placeholder) {
+  var groupById = {};
+  data.groups.forEach(function (g) { groupById[g.id] = g; });
+
+  // quizOnly: list only the groups marked quiz:true (red and white grapes).
+  function fillSelect(select, placeholder, quizOnly) {
     select.appendChild(new Option(placeholder, ''));
     data.groups.forEach(function (g) {
+      if (quizOnly && !g.quiz) return;
       var og = document.createElement('optgroup');
       og.label = g.label;
-      data.wines.filter(function (w) { return w.group === g.id; }).forEach(function (w) {
-        og.appendChild(new Option(w.name, w.id));
-      });
+      data.wines.filter(function (w) { return w.group === g.id; })
+        .sort(function (a, b) { return a.name.localeCompare(b.name); })
+        .forEach(function (w) { og.appendChild(new Option(w.name, w.id)); });
       select.appendChild(og);
     });
+  }
+
+  // Three suggestions for a wine: the hand-written list if it has one, otherwise the
+  // closest styles of the same colour (nearest on the four scales). Only quiz groups.
+  function suggestionsFor(wine) {
+    var picks = (wine.tryNext || []).filter(function (t) {
+      return byId[t.id] && groupById[byId[t.id].group].quiz;
+    });
+    if (picks.length >= 3) return picks.slice(0, 3);
+
+    var traits = wine.group === 'red'
+      ? [['body', 'body'], ['tannin', 'grip'], ['acidity', 'freshness']]
+      : [['body', 'body'], ['acidity', 'freshness'], ['sweetness', 'sweetness']];
+    var taken = picks.map(function (t) { return t.id; });
+    var ranked = data.wines
+      .filter(function (w) { return w.id !== wine.id && w.group === wine.group && taken.indexOf(w.id) < 0; })
+      .map(function (w) {
+        var dist = 0;
+        ['body', 'tannin', 'acidity', 'sweetness'].forEach(function (k) { dist += Math.abs(w[k] - wine[k]); });
+        return { wine: w, dist: dist };
+      })
+      .sort(function (a, b) { return a.dist - b.dist || a.wine.name.localeCompare(b.wine.name); });
+
+    ranked.slice(0, 3 - picks.length).forEach(function (r) {
+      var same = traits.filter(function (t) { return r.wine[t[0]] === wine[t[0]]; }).map(function (t) { return t[1]; });
+      var why = same.length >= 2
+        ? 'Very similar in ' + same.slice(0, -1).join(', ') + ' and ' + same[same.length - 1] + '.'
+        : same.length === 1
+          ? 'A close match in style, with the same ' + same[0] + '.'
+          : 'A close match in overall style.';
+      picks.push({ id: r.wine.id, why: why });
+    });
+    return picks;
   }
 
   function whereLinks(wine) {
@@ -67,11 +105,12 @@
   var likeSelect = document.getElementById('like-select');
   var likeResults = document.getElementById('like-results');
   if (likeSelect && likeResults) {
-    fillSelect(likeSelect, 'Choose a wine you enjoy…');
+    fillSelect(likeSelect, 'Choose a red or white grape you enjoy…', true);
 
     var renderLike = function () {
       likeResults.textContent = '';
       var wine = byId[likeSelect.value];
+      if (wine && !groupById[wine.group].quiz) wine = null;
       state.like = wine ? wine.id : '';
       writeHash(state);
       if (!wine) return;
@@ -83,7 +122,7 @@
       likeResults.appendChild(intro);
 
       var grid = el('div', 'dtool__cards');
-      wine.tryNext.forEach(function (t) {
+      suggestionsFor(wine).forEach(function (t) {
         var next = byId[t.id];
         if (!next) return;
         var card = el('article', 'dtool__card');
@@ -96,7 +135,7 @@
       likeResults.appendChild(grid);
     };
     likeSelect.addEventListener('change', renderLike);
-    if (state.like && byId[state.like]) {
+    if (state.like && byId[state.like] && groupById[byId[state.like].group].quiz) {
       likeSelect.value = state.like;
       renderLike();
     }
