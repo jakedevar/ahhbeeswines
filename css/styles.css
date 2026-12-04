@@ -2635,3 +2635,120 @@ a.france-region:focus-visible {
 @media (prefers-reduced-motion: reduce) {
   a.france-region:hover { transform: none; }
 }
+
+/* ---------- France polish: layout, readability, graphics ---------- */
+.page--france .section { padding: 2rem 0; }
+.page--france .section p,
+.page--france .edu-block p,
+.page--france .learn-more p { text-align: left; }
+.page--france .section-intro { text-align: left; margin-left: 0; margin-right: 0; max-width: 72ch; }
+.page--france .edu-block { margin-bottom: 1.25rem; }
+.page--france .wine-table-wrap { margin: 1rem 0 1.5rem; }
+.page--france .wine-table { min-width: 0; font-size: 0.9rem; }
+.page--france .wine-table th,
+.page--france .wine-table td { padding: 0.6rem 0.75rem; overflow-wrap: break-word; word-break: normal; }
+.page--france .wine-table-wrap::after { display: none; }
+.page--france .wine-table tbody tr:nth-child(even) { background: rgba(31,58,110,0.03); }
+.page--france .table-note { margin: 0.5rem 0 1.25rem; }
+
+/* Reader-facing note (replaces long development disclaimers) */
+.fr-note {
+  font-size: 0.88rem;
+  color: #4a4a4a;
+  background: #f3f5fa;
+  border-left: 4px solid #1f3a6e;
+  border-radius: 0 6px 6px 0;
+  padding: 0.6rem 0.9rem;
+  max-width: 72ch;
+  margin: 1rem 0;
+  text-align: left;
+}
+
+/* Figures: SVG graphics and charts with source notes */
+.fr-figure { margin: 1.25rem auto; max-width: 860px; }
+.fr-figure svg { display: block; width: 100%; height: auto; }
+.fr-figure--narrow { max-width: 560px; }
+.fr-source {
+  font-size: 0.8rem;
+  color: #666;
+  margin: 0.5rem 0 0;
+  text-align: left;
+  max-width: 72ch;
+}
+figcaption.fr-source { text-align: left; }
+
+/* Pie chart pairs */
+.fr-pies { display: flex; flex-wrap: wrap; gap: 1.5rem 3rem; justify-content: center; margin: 1.25rem 0; }
+.fr-pies .pie-chart-wrap h3 { font-size: 1.15rem; margin-bottom: 0.8rem; }
+.fr-pies .pie-chart { width: 200px; height: 200px; margin-bottom: 0.9rem; }
+.fr-pies .pie-chart-legend { max-width: 260px; }
+
+/* Side-by-side comparison cards (2-3 columns) */
+.fr-compare { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; margin: 1.25rem 0; }
+.fr-compare__card {
+  background: #fff;
+  border-radius: 10px;
+  border-top: 5px solid #1f3a6e;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+  padding: 1rem 1.15rem;
+}
+.fr-compare__card--b { border-top-color: #8b1a2b; }
+.fr-compare__card--c { border-top-color: #b8902a; }
+.fr-compare__title { font-family: 'Playfair Display', Georgia, serif; font-size: 1.2rem; margin: 0 0 0.5rem; text-align: left; }
+.fr-compare__card dl { margin: 0; }
+.fr-compare__card dt { font-weight: 700; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.05em; color: #6b6b6b; margin-top: 0.6rem; }
+.fr-compare__card dd { margin: 0.1rem 0 0; font-size: 0.92rem; }
+
+/* Numbered step flow (production steps) */
+.fr-steps { list-style: none; counter-reset: frstep; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 0.9rem; padding: 0; margin: 1.25rem 0; }
+.fr-steps li {
+  counter-increment: frstep;
+  position: relative;
+  background: #f3f5fa;
+  border-radius: 10px;
+  padding: 2.6rem 1rem 0.9rem;
+  font-size: 0.92rem;
+}
+.fr-steps li::before {
+  content: counter(frstep);
+  position: absolute; top: 0.7rem; left: 1rem;
+  width: 1.7rem; height: 1.7rem; border-radius: 50%;
+  background: #1f3a6e; color: #fff; font-weight: 700; font-size: 0.9rem;
+  display: flex; align-items: center; justify-content: center;
+}
+.fr-steps strong { display: block; font-family: 'Playfair Display', Georgia, serif; font-size: 1.05rem; margin-bottom: 0.2rem; }
+
+/* Sweetness scale (stacked rows, no clipping on small screens) */
+.fr-scale { list-style: none; padding: 0; margin: 1.25rem 0; display: grid; gap: 0.5rem; }
+.fr-scale li { display: grid; grid-template-columns: 8.5rem 1fr; gap: 0.25rem 1rem; align-items: center; background: #fff; border: 1px solid #e2d6cf; border-radius: 8px; padding: 0.55rem 0.9rem; }
+.fr-scale__name { font-weight: 700; }
+.fr-scale__gl { display: block; font-size: 0.8rem; color: #666; font-weight: 400; }
+.fr-scale__bar { height: 0.7rem; border-radius: 6px; background: #ece7e1; position: relative; overflow: hidden; }
+.fr-scale__bar span { position: absolute; inset: 0 auto 0 0; background: linear-gradient(90deg, #d9c27a, #b8902a); border-radius: 6px; }
+.fr-scale__desc { grid-column: 2; font-size: 0.9rem; margin: 0; }
+
+/* Compact discovery table on the France landing page */
+.fr-style-table td:first-child { font-weight: 700; }
+
+/* Map figures: keep labels readable on phones */
+.fr-map { margin: 1rem auto; max-width: 760px; }
+.fr-map svg { display: block; width: 100%; height: auto; background: #f3f5fa; border-radius: 10px; }
+
+@media (max-width: 600px) {
+  .page--france .wine-table { font-size: 0.82rem; }
+  .page--france .wine-table th,
+  .page--france .wine-table td { padding: 0.5rem 0.45rem; }
+  .page--france .wine-table__header-row th { font-size: 0.7rem; letter-spacing: 0.02em; }
+  .fr-scale li { grid-template-columns: 1fr; }
+  .fr-scale__desc { grid-column: 1; }
+}
+
+@media print {
+  .page--france { background: #fff !important; }
+  .page--france .section, .page--france .region-nav { box-shadow: none; width: 100%; max-width: none; background: #fff; }
+  .page--france .nav, .page--france .page-jump { display: none; }
+  .page--france .wine-table-wrap { overflow: visible; box-shadow: none; }
+  .page--france .wine-table { font-size: 0.75rem; }
+  .page--france .wine-table tr, .fr-compare__card, .fr-steps li, .fr-figure, .pie-chart-wrap { break-inside: avoid; }
+  .page--france .pie-chart, .fr-scale__bar span, .fr-steps li::before { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
