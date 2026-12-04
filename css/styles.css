@@ -2576,3 +2576,62 @@ button:focus-visible {
   .discover-featured, .dtool__cards, .dtool__controls--pair { grid-template-columns: 1fr; }
   .discover-hero { padding: 3rem 0 2.5rem; }
 }
+
+/* ---------- France pages ---------- */
+.page--france { background-image: linear-gradient(160deg, #1f3a6e 0%, #3b2a5a 55%, #7a1f33 100%); --region-accent: #1f3a6e; }
+.table-header--france { background: #1f3a6e; }
+.table-header--france-alt { background: #8b1a2b; }
+.wine-table:has(.table-header--france) tbody td:first-child { border-left-color: #1f3a6e; }
+.wine-table:has(.table-header--france-alt) tbody td:first-child { border-left-color: #8b1a2b; }
+.page--france .edu-block { border-left-color: #1f3a6e; }
+.page--france .section > .container:not(.text-center) > h2::after { background: #1f3a6e; }
+.page--france .learn-more summary:hover { color: #1f3a6e; }
+.france-divider { border: 0; border-top: 1px solid #e2d6cf; margin: 2rem auto; max-width: 600px; }
+.france-rank { max-width: 72ch; }
+
+.france-regions {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.1rem;
+  margin: 1.5rem 0 0.5rem;
+}
+.france-region {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  background: #fff;
+  border-radius: 10px;
+  border-top: 5px solid #1f3a6e;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+  padding: 1.1rem 1.25rem 1rem;
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+a.france-region:hover,
+a.france-region:focus-visible {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.14);
+}
+.france-region__name { font-family: 'Playfair Display', Georgia, serif; font-size: 1.25rem; margin: 0; color: #2c2c2c; text-align: left; }
+.france-region__tag { margin: 0; font-size: 0.95rem; }
+.france-region__grapes { margin: 0; font-size: 0.85rem; color: #555; }
+.france-region__cta { margin-top: auto; font-weight: 700; font-size: 0.9rem; color: #1f3a6e; }
+.france-region--soon { background: #faf8f5; box-shadow: none; border: 1px dashed #d8cfc6; border-top: 5px solid #b8b0a8; }
+.france-region--soon .france-region__name { color: #6b6b6b; }
+.france-region__badge {
+  align-self: flex-start;
+  margin-top: auto;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 0.2rem 0.6rem;
+  border-radius: 20px;
+  background: #ece7e1;
+  color: #6b6b6b;
+}
+@media (prefers-reduced-motion: reduce) {
+  a.france-region:hover { transform: none; }
+}
