@@ -2743,6 +2743,14 @@ figcaption.fr-source { text-align: left; }
   .fr-scale__desc { grid-column: 1; }
 }
 
+/* Wide SVG graphics: scroll sideways on small screens so labels stay readable */
+.fr-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.fr-scroll svg { min-width: 680px; }
+@media print {
+  .fr-scroll { overflow: visible; }
+  .fr-scroll svg { min-width: 0; }
+}
+
 @media print {
   .page--france { background: #fff !important; }
   .page--france .section, .page--france .region-nav { box-shadow: none; width: 100%; max-width: none; background: #fff; }
